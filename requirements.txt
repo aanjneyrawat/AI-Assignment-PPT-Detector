@@ -1,0 +1,13 @@
+
+streamlit
+scikit-learn
+pandas
+numpy
+matplotlib
+plotly
+PyMuPDF
+python-pptx
+python-docx
+nltk
+joblib
+reportlab
