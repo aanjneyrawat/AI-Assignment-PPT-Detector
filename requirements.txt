@@ -11,3 +11,4 @@ python-docx
 nltk
 joblib
 reportlab
+pytesseract
